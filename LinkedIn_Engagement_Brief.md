@@ -39,7 +39,7 @@ Monitor relevant public LinkedIn activity from:
 6. Salesforce practice leaders, hiring managers, and employees sharing openings or team news.
 7. Career changers and Salesforce career-community voices where the discussion is useful and substantive.
 
-The user has not yet approved a final list of 12 individual accounts. A candidate spreadsheet exists, but names and profile URLs are **pending review**. Treat it as a research shortlist, not an approved watchlist. Verify identity, current role, profile URL, recent activity, and relevance before recommending an account for approval. Include the intended mix of two recruiters, one hiring manager/practice leader, and one technical Salesforce expert among the four additional candidates. Do not silently mark candidates approved.
+The user has not yet approved a final list of 12 individual accounts. The candidate tracker is maintained in `LinkedIn_Watchlist_Candidates.csv`; names and profile URLs remain **pending review**. Treat it as a research shortlist, not an approved watchlist. Verify identity, current role, profile URL, recent activity, and relevance before recommending an account for approval. Include the intended mix of two recruiters, one hiring manager/practice leader, and one technical Salesforce expert among the four additional candidates. Do not silently mark candidates approved.
 
 Watch company activity from Salesforce consulting firms, implementation partners, and companies hiring Salesforce professionals. Include firms serving supply chain, logistics, transportation, and operations, but keep the overall search industry-agnostic.
 
@@ -142,6 +142,13 @@ Include:
 7. A short set of priorities for the following week.
 
 Do not fabricate engagement metrics, new connections, or completed actions. If data is unavailable, mark it as unavailable.
+
+## Repository maintenance
+
+- Last reviewed: 2026-12-11.
+- `LinkedIn_Engagement_Brief.md` is the primary operating brief.
+- `LinkedIn_Watchlist_Candidates.csv` is the supporting candidate tracker; all candidates remain pending until Joanna reviews and approves them.
+- Keep the tracker and this brief synchronized when approved watchlist decisions or setup details change.
 
 ## GitHub repository and branch policy — mandatory
 
