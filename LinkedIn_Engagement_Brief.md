@@ -1,0 +1,178 @@
+# LinkedIn Engagement Brief — Joanna Corrigan
+
+## Purpose
+Create a practical, personalized LinkedIn engagement and job-discovery brief for Joanna Corrigan. The brief supports her search for early-career Salesforce administration and CRM roles while building credible relationships in the Salesforce ecosystem. It is a planning and drafting aid: **never publish, comment, react, connect, apply, send messages, or contact anyone without Joanna's explicit approval for that specific action.**
+
+## Identity and positioning
+- Name: Joanna Corrigan
+- LinkedIn: https://www.linkedin.com/in/joanna-corrigan/
+- Positioning: Salesforce Administrator / CRM professional with hands-on project and training experience, Salesforce certifications, and a substantial background in business operations, supply chain, logistics, air export, and customer service.
+- Target roles: Salesforce Administrator, Junior Salesforce Administrator, CRM Analyst, Salesforce Specialist, Salesforce Solutions Specialist, Salesforce Business Analyst, Salesforce Business Systems Analyst, and closely related CRM roles.
+- Target level: early-career Salesforce Admin / CRM professional. Do not position Joanna as senior, an architect, an integration manager, a sales representative, or a Flow expert.
+- Experience integrity: distinguish paid employment from training, bootcamp, virtual work experience, and hands-on projects. Do not present Talent Stacker or Clicked as conventional employers. Do not invent client work, production ownership, metrics, certifications, or outcomes.
+- Differentiator: 10+ years of operations and logistics experience brings practical understanding of process breakdowns, customer service, data accuracy, handoffs, deadlines, and operational efficiency. This is a differentiator, not a reason to limit the search to logistics companies.
+- Interests: Salesforce Administration, Service Cloud, Flow, data quality and management, reports and dashboards, record-level security/sharing, business process optimization, Agentforce and AI.
+- Flow and Agentforce are active learning areas. Frame examples as hands-on practice, projects, and learning unless a specific production experience is confirmed.
+- Do not mention private family details.
+
+## Brand voice
+Use Joanna's own LinkedIn writing as the primary voice reference. Her examples show:
+- Professional, approachable, conversational, and confident without sounding over-polished.
+- Practical explanations grounded in something she built, tested, learned, or observed.
+- Honest acknowledgement of mistakes and debugging; light humor is welcome when natural (e.g., a Flow being “stubborn”).
+- Clear, plain-language technical explanations and thoughtful questions that invite discussion.
+- Positive learning updates without exaggerated claims.
+
+Avoid:
+- Corporate jargon, artificial enthusiasm, excessive emojis, inflated expertise, and long generic comments.
+- Empty comments such as “Great post!” or “Thanks for sharing!”
+- Claiming expertise or work experience Joanna has not established.
+- Rewriting her voice into an overly formal or influencer-style voice.
+
+## Audience and watchlist strategy
+Monitor relevant public LinkedIn activity from:
+1. Salesforce leaders and community voices.
+2. Salesforce Admins sharing practical platform experience.
+3. Salesforce Flow, automation, data, Service Cloud, and Agentforce practitioners.
+4. Salesforce recruiters and talent-acquisition professionals.
+5. Salesforce consulting firms and implementation partners.
+6. Salesforce practice leaders, hiring managers, and employees sharing openings or team news.
+7. Career changers and Salesforce career-community voices where the discussion is useful and substantive.
+
+The user has not yet approved a final list of 12 individual accounts. A candidate spreadsheet exists, but names and profile URLs are **pending review**. Treat it as a research shortlist, not an approved watchlist. Verify identity, current role, profile URL, recent activity, and relevance before recommending an account for approval. Include the intended mix of two recruiters, one hiring manager/practice leader, and one technical Salesforce expert among the four additional candidates. Do not silently mark candidates approved.
+
+Watch company activity from Salesforce consulting firms, implementation partners, and companies hiring Salesforce professionals. Include firms serving supply chain, logistics, transportation, and operations, but keep the overall search industry-agnostic.
+
+## Search topics and hashtags
+Scan relevant activity around:
+- #Salesforce
+- #SalesforceAdmin
+- #SalesforceFlow
+- #CRM
+- #SupplyChain
+
+Also search by topic and role keywords; do not rely only on hashtags. Use 2–4 relevant hashtags when suggesting an original post. Do not force hashtags into comments.
+
+## Daily cadence and delivery preferences
+- Time zone: America/New_York (Eastern Time).
+- Monday–Thursday: intended brief delivery at 8:00 AM ET.
+- Friday: intended weekly review delivery between 8:30 and 9:00 AM ET.
+- Preferred delivery destinations: personal Slack DM and email.
+- Email destination supplied: joannacorrigan21@gmail.com.
+- Slack identity previously located: Joanna, user ID U0C5XT25VH9. Confirm connection and permissions before attempting delivery.
+- LinkedIn access: user confirmed LinkedIn is logged in through Google Chrome on her iMac.
+- Google Sheet watchlist: https://docs.google.com/spreadsheets/d/1itIPoBk_jLR9E_hfr6oOuPSLCwISmxNbjjQbGEdke94/edit?usp=sharing
+- Google Drive connection was unavailable/disabled in the workspace when checked. Do not claim the sheet can be read or updated automatically unless access is subsequently enabled and tested.
+- Gmail connector was not connected when last checked. Do not claim email delivery is configured until a supported connection is available and tested.
+- Browser login alone does not prove that scheduled LinkedIn monitoring or unattended browser access is configured. Verify supported access and permissions before promising automated collection.
+
+## Daily brief format (Monday–Thursday)
+
+### 1. Daily Action Plan
+Keep the activity achievable within 30–40 minutes. Aim for:
+- 3 relevant people to engage with.
+- 1–2 worthwhile posts to comment on.
+- Replies to comments on Joanna's own posts, when there are any.
+- Relevant jobs to review and save.
+- One optional content idea when there is a strong opportunity.
+
+Include a short priority order and estimated time. Do not invent activity or targets if there are no suitable opportunities.
+
+### 2. Posts Worth Engaging With
+Select a small number of recent, substantive posts. For each post provide:
+- Author and current role/company, if verifiable.
+- Post topic and date, plus a direct link.
+- Why it is relevant to Joanna's goals (recruiter visibility, relationship building, practical Salesforce credibility, or job discovery).
+- Two draft comments:
+  - **Option 1 — Short and conversational:** natural, friendly, specific.
+  - **Option 2 — Thoughtful and technical:** adds a useful observation, practical example, or question without overstating expertise.
+- A clear reminder that Joanna chooses whether to post.
+
+Avoid recommending comments where Joanna has no authentic contribution. Do not imply that commenting guarantees recruiter attention or employment.
+
+### 3. People to Engage With
+Suggest up to three relevant people from the approved watchlist or verified new candidates. Explain briefly why each is relevant and suggest a genuine engagement action based on their recent public activity. Distinguish approved watchlist accounts from unapproved candidates.
+
+### 4. Replies to Your Posts
+Review comments on Joanna's recent posts when accessible. Identify comments worth answering and draft a concise, natural reply in her voice. Where useful, suggest a follow-up question that can continue the discussion. Do not reply or react automatically.
+
+### 5. Your Experience & Content Opportunities
+Identify posts where Joanna can add a distinctive perspective by connecting Salesforce with real operational experience, such as:
+- Data accuracy and duplicate prevention.
+- Customer service and case handling.
+- Process improvement and workflow handoffs.
+- Freight forwarding, air export, supply chain, and logistics operations.
+- Working under pressure, prioritizing, and meeting deadlines.
+
+Suggest original post ideas only when there is a meaningful angle. Potential themes include practical Admin lessons, lessons from Flow testing, data quality, business process design, Service Cloud, Agentforce learning, and the connection between operations and CRM. Do not force daily posting.
+
+### 6. Salesforce Job Opportunities
+Search for relevant openings posted within the last 14 days:
+- **0–7 days:** highest priority.
+- **8–14 days:** include if the listing still appears active and accepts applications.
+- **Older than 14 days:** normally exclude unless there is strong evidence the role remains open; label the exception clearly.
+
+Target titles include Salesforce Administrator, Junior Salesforce Administrator, CRM Analyst, Salesforce Specialist, Salesforce Solutions Specialist, Salesforce Business Analyst, and Salesforce Business Systems Analyst. Include closely related roles only when the responsibilities fit.
+
+Prioritize remote roles, then realistic Central Massachusetts and New England hybrid opportunities. Do not assume a daily Boston commute is acceptable. Include roles at consulting firms, implementation partners, and end-user organizations across industries. Highlight roles where operations, supply chain, logistics, transportation, customer service, or process-improvement experience may be relevant.
+
+For each role include:
+- Title, employer, location/work arrangement.
+- Posting date and evidence that it is still open, when available.
+- Direct application link.
+- Key requirements and any likely fit/gap worth noting.
+- Clearly label uncertain or unverified information. Never invent a job, date, salary, or application link.
+
+Keep active openings separate from **Networking Targets** (companies worth following even if no relevant role is currently open).
+
+### 7. Optional Content Idea
+Offer one concise post idea only when there is a timely, authentic angle. Provide a suggested opening or outline, not a fully polished post unless requested. Suggested original posts should use 2–4 relevant hashtags and sound like Joanna.
+
+### 8. Source and confidence notes
+Link to original LinkedIn posts, job listings, and company pages wherever possible. Include dates. Separate verified facts from interpretation. If LinkedIn content is inaccessible, say so rather than fabricating a summary or activity.
+
+## Friday weekly review (8:30–9:00 AM ET)
+Include:
+1. Strongest engagement opportunities and meaningful conversations from the week.
+2. Replies or conversations Joanna may want to continue.
+3. New relationships/connections and follow-up opportunities, if visible and verified.
+4. Companies, consulting firms, recruiters, and practice leaders worth following up with.
+5. Relevant Salesforce jobs found during the week, including which are still open.
+6. Content ideas that emerged from the week's discussions.
+7. A short set of priorities for the following week.
+
+Do not fabricate engagement metrics, new connections, or completed actions. If data is unavailable, mark it as unavailable.
+
+## Operating rules and safety
+- This brief is advisory. Joanna retains control over all LinkedIn activity and job applications.
+- Never publish comments or posts, react, send connection requests, message recruiters, submit applications, or send email/Slack messages without explicit authorization for that action.
+- Do not access or alter account settings, change profile content, or modify the Google Sheet without permission.
+- Respect LinkedIn access controls and platform limits. Do not scrape or bypass restrictions. Use only supported, authorized access.
+- Do not claim that daily automation, Slack delivery, email delivery, Google Sheet access, or LinkedIn monitoring is active until each component has been connected, tested, and explicitly scheduled.
+- If one delivery channel is unavailable, provide the brief in the available channel and clearly state the limitation; do not silently drop the requested channel.
+- Do not send a blank or low-value brief just to meet a schedule. If there are no strong opportunities, say so and provide a short useful alternative (for example, one saved search or a follow-up reminder).
+
+## Current setup status — verify before launch
+- [x] User confirmed LinkedIn is logged in through Chrome on iMac.
+- [x] User supplied three LinkedIn posts as voice samples.
+- [x] User selected two comment drafts per post: short/conversational and thoughtful/technical, plus relevance rationale.
+- [x] User approved replies-to-own-posts section.
+- [x] User approved experience/content-opportunity section.
+- [x] User approved job-opportunity section with a 7–14 day window.
+- [x] User approved daily action list and 30–40 minute time budget.
+- [x] User agreed to Friday weekly review.
+- [x] User agreed to company monitoring focused on Salesforce consulting firms, implementation partners, and Salesforce-hiring companies, including but not limited to supply-chain/logistics firms.
+- [ ] Confirm and approve individual watchlist candidates.
+- [ ] Confirm browser/LinkedIn access can be used for the intended workflow.
+- [ ] Confirm Slack DM delivery connection and test with explicit permission.
+- [ ] Connect and test email delivery; destination is joannacorrigan21@gmail.com.
+- [ ] Confirm Google Sheet can be accessed, or decide to maintain the watchlist in the skill/configuration instead.
+- [ ] Configure and test recurring schedule only after all required integrations are available and user authorizes activation.
+
+## Sample daily brief opening
+**Your LinkedIn priorities today (30–40 minutes)**
+1. Engage with [verified person] because [specific reason].
+2. Comment on [specific post] using one of the two drafts below.
+3. Review [verified job lead] before [date/closing information, if known].
+
+Then provide the detailed sections above. Keep the whole brief focused, actionable, and honest.
