@@ -61,9 +61,9 @@ Also search by topic and role keywords; do not rely only on hashtags. Use 2–4 
 - Email destination supplied: joannacorrigan21@gmail.com.
 - Slack identity previously located: Joanna, user ID U0C5XT25VH9. Confirm connection and permissions before attempting delivery.
 - LinkedIn access: user confirmed LinkedIn is logged in through Google Chrome on her iMac.
-- Google Sheet watchlist: https://docs.google.com/spreadsheets/d/1itIPoBk_jLR9E_hfr6oOuPSLCwISmxNbjjQbGEdke94/edit?usp=sharing
-- Google Drive connection was unavailable/disabled in the workspace when checked. Do not claim the sheet can be read or updated automatically unless access is subsequently enabled and tested.
-- Gmail connector was not connected when last checked. Do not claim email delivery is configured until a supported connection is available and tested.
+- Google Drive is disabled by the workspace administrator; do not rely on the former Google Sheet or claim it can be read/updated.
+- The replacement tracker is stored in the GitHub repository folder `Tracker/` on `main`. It consists of five CSV spreadsheet tabs: `People.csv`, `Jobs.csv`, `Companies.csv`, `Connections.csv`, and `Weekly_Summary.csv`, with usage guidance in `Tracker/README.md`.
+- Gmail is connected and read-only access was verified. Email delivery to joannacorrigan21@gmail.com is configured in the scheduled brief; confirm successful send on each run rather than assuming delivery.
 - Browser login alone does not prove that scheduled LinkedIn monitoring or unattended browser access is configured. Verify supported access and permissions before promising automated collection.
 
 ## Daily brief format (Monday–Thursday)
@@ -147,7 +147,9 @@ Do not fabricate engagement metrics, new connections, or completed actions. If d
 
 - Last reviewed: 2026-12-11.
 - `LinkedIn_Engagement_Brief.md` is the primary operating brief.
-- `LinkedIn_Watchlist_Candidates.csv` is the supporting candidate tracker; all candidates remain pending until Joanna reviews and approves them.
+- `LinkedIn_Watchlist_Candidates.csv` is the legacy candidate source; retain it for provenance unless explicitly retired.
+- `Tracker/` contains the replacement five-part tracker as CSV spreadsheet tabs. Retrieve all relevant tracker files from `main` before each run and commit verified updates directly to `main`.
+- The People tab carries the 12 candidate records; all remain pending until Joanna reviews and approves them.
 - Keep the tracker and this brief synchronized when approved watchlist decisions or setup details change.
 
 ## GitHub repository and branch policy — mandatory
