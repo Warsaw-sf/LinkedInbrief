@@ -143,6 +143,14 @@ Include:
 
 Do not fabricate engagement metrics, new connections, or completed actions. If data is unavailable, mark it as unavailable.
 
+## GitHub repository and branch policy — mandatory
+
+- Use the existing `main` branch for all work in this repository.
+- Do not create future branches, feature branches, temporary branches, sub-branches, or any other branches.
+- Do not open or create pull requests. Changes should be committed directly to `main`.
+- Do not use a pull-request-based merge workflow. If a merge is needed, integrate the changes directly into `main` without creating a pull request, while preserving existing work and checking for conflicts.
+- Before any write, confirm the target branch is `main`. Never push repository work to another branch.
+
 ## GitHub synchronization — required before and after every brief run
 
 ### Before starting the brief
