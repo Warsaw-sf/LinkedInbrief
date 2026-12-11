@@ -143,6 +143,23 @@ Include:
 
 Do not fabricate engagement metrics, new connections, or completed actions. If data is unavailable, mark it as unavailable.
 
+## GitHub synchronization — required before and after every brief run
+
+### Before starting the brief
+1. Pull/fetch the latest version of the `Warsaw-sf/LinkedInbrief` repository from GitHub (default branch: `main`) before reading or using the brief instructions, watchlist, templates, or other repository-managed files.
+2. Check that the working copy and all required files are up to date with the latest repository version. Use the current GitHub versions as the source of truth; do not rely on stale local copies or cached instructions.
+3. If the pull/fetch reveals changes, refresh the working copies and use those latest versions for the entire run.
+4. If GitHub cannot be reached, or the latest files cannot be retrieved or verified, stop and tell Joanna. Do not proceed using potentially outdated instructions unless Joanna explicitly authorizes that exception.
+
+### After finishing the brief
+1. Save any changes made during the run to repository-managed files, including approved updates to the brief, watchlist, templates, or other supporting materials. Do not add temporary research notes or personal data that do not belong in the repository.
+2. Push/commit all intended changes to `Warsaw-sf/LinkedInbrief` on the appropriate branch (normally `main`). Use a clear commit message describing the changes.
+3. Verify that the push/commit succeeded and that GitHub shows the updated files. Report the commit or repository link in the completion summary.
+4. If there are no repository changes, state that no changes needed to be pushed. Do not create an empty or unnecessary commit.
+5. If the push fails, preserve the work, clearly report that the GitHub repository was not updated, and do not claim synchronization succeeded.
+
+These synchronization steps apply to every scheduled and manually requested brief run. They do not authorize publishing or interacting on LinkedIn, sending messages, applying for jobs, or changing external accounts. Those actions still require Joanna's explicit approval.
+
 ## Operating rules and safety
 - This brief is advisory. Joanna retains control over all LinkedIn activity and job applications.
 - Never publish comments or posts, react, send connection requests, message recruiters, submit applications, or send email/Slack messages without explicit authorization for that action.
