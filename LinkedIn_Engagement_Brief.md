@@ -125,6 +125,18 @@ For each role include:
 
 Keep active openings separate from **Networking Targets** (companies worth following even if no relevant role is currently open).
 
+
+
+### Inaccessible job postings — mandatory capture and logging rule
+A job listing must not be discarded merely because its page cannot be opened from the research/browser session. If a relevant posting is found but is inaccessible during the run:
+1. Capture and preserve the **exact, full, canonical URL of the job posting** from the search result, source record, or referring page. It must be a normal link that Joanna can open outside the run; do not use session-only, temporary, search-result, tracking, or fabricated URLs.
+2. Put that URL in the Jobs tracker **Job Posting URL** column. Keep **Application URL** separate: enter a direct employer/ATS application URL only when it was actually found and verified. If it is unknown or unverified, leave it blank or label it clearly in Notes; never substitute an assumed URL.
+3. Set **Access Status** to **Blocked during run** and explain the failure briefly in Notes (for example, page timeout, sign-in wall, 403, or broken redirect). Do not imply the user cannot access it; say that it could not be opened from the run.
+4. Preserve every useful detail available from search snippets, structured job data, employer pages, cached/source excerpts, or other reliable sources: title, company, location, work arrangement, employment type, posting date, salary, deadline, requirements, responsibilities, seniority, Salesforce products/skills, and any stated application instructions. Record the source of each detail and clearly label anything not independently verified.
+5. In the daily brief, show the clickable Job Posting URL even when the listing page itself was inaccessible in the run. Add the available job details and explicitly say which facts need Joanna to confirm by opening the link. Include a second employer/ATS application link only if verified.
+6. If the original posting URL is missing or malformed, make a reasonable effort to find the same posting on the employer's career site or ATS and retain both URLs when available. If no user-accessible canonical posting link can be verified, do not invent one; log the listing as **Link unavailable — verification needed** with the best source reference and explain the limitation.
+7. Do not mark a role as currently active solely because a search result exists. Record the evidence and date checked; use **Unconfirmed** when live status cannot be checked. Do not silently omit an otherwise relevant lead because of access trouble.
+
 ### 7. Optional Content Idea
 Offer one concise post idea only when there is a timely, authentic angle. Provide a suggested opening or outline, not a fully polished post unless requested. Suggested original posts should use 2–4 relevant hashtags and sound like Joanna.
 
@@ -148,7 +160,7 @@ Do not fabricate engagement metrics, new connections, or completed actions. If d
 - Last reviewed: 2026-12-11.
 - `LinkedIn_Engagement_Brief.md` is the primary operating brief.
 - `LinkedIn_Watchlist_Candidates.csv` is the legacy candidate source; retain it for provenance unless explicitly retired.
-- `Tracker/` contains the replacement five-part tracker as CSV spreadsheet tabs. Retrieve all relevant tracker files from `main` before each run and commit verified updates directly to `main`.
+- `Tracker/` contains the replacement five-part tracker as CSV spreadsheet tabs. The Jobs tab includes separate `Job Posting URL`, `Application URL`, and `Access Status` fields so a posting link is retained even when it cannot be opened during a run. Retrieve all relevant tracker files from `main` before each run and commit verified updates directly to `main`.
 - The People tab carries the 12 candidate records; all remain pending until Joanna reviews and approves them.
 - Keep the tracker and this brief synchronized when approved watchlist decisions or setup details change.
 
